@@ -68,8 +68,6 @@
                     <th><?= $this->Paginator->sort('id') ?></th>
                     <th><?= $this->Paginator->sort('name') ?></th>
                     <th><?= $this->Paginator->sort('email') ?></th>
-                    <th><?= $this->Paginator->sort('created') ?></th>
-                    <th><?= $this->Paginator->sort('modified') ?></th>
                     <th><?= $this->Paginator->sort('status') ?></th>
                     <th class="actions"><?= __('Actions') ?></th>
                 </tr>
@@ -81,8 +79,6 @@
                     <td><?= $this->Number->format($participant->id) ?></td>
                     <td><?= h($participant->name) ?></td>
                     <td><?= h($participant->email) ?></td>
-                    <td><?= h($participant->created) ?></td>
-                    <td><?= h($participant->modified) ?></td>
                     <td><?= h($participant->status) ?></td>
 					<td class="actions text-center">
 						<div class="btn-group shadow" role="group" aria-label="Basic example">

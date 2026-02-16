@@ -43,10 +43,7 @@
                     <?php echo $this->Form->control('attendance'); ?>
                     <?php echo $this->Form->control('registered_date'); ?>
                     <?php echo $this->Form->control('type'); ?>
-                    <?php echo $this->Form->control('status', ['class' => 'form-select', 'empty' => 'Select status', 'options' =>
-                    ['Completed' => 'Completed',
-                    'In Progress' => 'In Progress',
-                    'Cancelled' => 'Cancelled']]); ?>
+                    <?= $this->Form->hidden('status', ['value' => 'active']) ?>
                
             </fieldset>
 				<div class="text-end">

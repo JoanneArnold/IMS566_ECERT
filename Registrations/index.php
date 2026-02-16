@@ -71,8 +71,6 @@
                     <th><?= $this->Paginator->sort('attendance') ?></th>
                     <th><?= $this->Paginator->sort('registered_date') ?></th>
                     <th><?= $this->Paginator->sort('type') ?></th>
-                    <th><?= $this->Paginator->sort('created') ?></th>
-                    <th><?= $this->Paginator->sort('modified') ?></th>
                     <th><?= $this->Paginator->sort('status') ?></th>
                     <th class="actions"><?= __('Actions') ?></th>
                 </tr>
@@ -87,10 +85,10 @@
                     <td><?= h($registration->attendance) ?></td>
                     <td><?= h($registration->registered_date) ?></td>
                     <td><?= h($registration->type) ?></td>
-                    <td><?= h($registration->created) ?></td>
-                    <td><?= h($registration->modified) ?></td>
                     <td><?= h($registration->status) ?></td>
-		
+
+
+					
 					<td class="actions text-center">
 						<div class="btn-group shadow" role="group" aria-label="Basic example">
 							<?= $this->Html->link(__('<i class="far fa-folder-open"></i>'), ['action' => 'view', $registration->id], ['class' => 'btn btn-outline-primary btn-xs', 'escapeTitle' => false]) ?>
@@ -338,36 +336,6 @@ const status = new Chart(ctx_2, {
 			<?php echo $this->Form->create(null, ['valueSources' => 'query', 'url' => ['controller' => 'Registrations','action' => 'index']]); ?>
 				<fieldset>
 					<div class="mb-1"><?php echo $this->Form->control('id',['required' => false]); ?></div>
-
-					<div class="mb-1">
-						<?= $this->Form->control('user_id',[
-    						'options' => $participant ?? [],
-    						'empty' => 'Select',
-    						'class' => 'form-select']); ?>
-					</div>
-
-					<div class="mb-1">
-						<?= $this->Form->control('event_id', [
-    						'options' => $participant ?? [],
-    						'empty' => 'Select',
-    						'class' => 'form-select']); ?>
-					</div>
-					
-					<div class="mb-1">
-						<?php
-						echo $this->Form->label('Certificate Status');
-						echo '<br/>';
-						$options = [
-							'Completed' => 'Completed',
-							'In Progress' => 'In Progress',
-							'Cancelled' => 'Cancelled',
-						];
-						echo $this->Form->select('status', $options, [
-							'multiple' => 'checkbox',
-							'class' => 'form-check-input'
-						]);
-						?>
-					</div>
 				</fieldset>
 		<div class="text-end">
 			<?php 

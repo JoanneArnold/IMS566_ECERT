@@ -38,9 +38,8 @@
                 
                     <?php echo $this->Form->control('name'); ?>
                     <?php echo $this->Form->control('email'); ?>
-                    <?php echo $this->Form->control('status', ['class' => 'form-select', 'empty' => 'Select status',
-                    'options' => ['Completed' => 'Completed', 'In Progress' => 'In Progress', 'Cancelled' => 'Cancelled']]); ?>
-               
+                   <?= $this->Form->hidden('status', ['value' => 'active']) ?>
+
             </fieldset>
 				<div class="text-end">
 				  <?= $this->Form->button('Reset', ['type' => 'reset', 'class' => 'btn btn-outline-warning']); ?>

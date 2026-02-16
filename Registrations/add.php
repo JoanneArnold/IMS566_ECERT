@@ -35,19 +35,18 @@
                 
                     <?php echo $this->Form->control('participant_id', ['options' => $participants, 'class' => 'form-select', 'empty' => 'Select participants']); ?>
                     <?php echo $this->Form->control('event_id', ['options' => $events, 'class' => 'form-select', 'empty' => 'Select events']); ?>
-                    <?php echo $this->Form->control('attendance', ['class' => 'form-select', 'empty' => 'Select attendances', 'options' => 
+                    <?php echo $this->Form->control('attendance', ['class' => 'form-select', 'empty' => 'Select attendances', 'options' =>
                     ['Attended' => 'Attended',
                     'Absent' => 'Absent',
                     'Pending' => 'Pending']]); ?>
                     <?php echo $this->Form->control('registered_date'); ?>
-                    <?php echo $this->Form->control('type', ['class' => 'form-select', 'empty' => 'Select type', 'options' => 
-                    ['Participant' => 'Participant',
-                    'Committee Member' => 'Committee Member',
-                    'Staff' =>'Staff']]); ?>
-                    <?php echo $this->Form->control('status', ['class' => 'form-select', 'empty' => 'Select status','options' => 
-                    ['Completed' => 'Completed',
-                    'In Progress' => 'In Progress',
-                    'Cancelled' => 'Cancelled']]); ?>
+                    <?php echo $this->Form->control('type', ['class' => 'form-select', 'empty' => 'Select type', 'options' => [
+                        'Participants' => 'Participants',
+                        'Committee Member' => 'Committee Member',
+                        'Staff' => 'Staff'
+                    ]]); ?>
+                    <?= $this->Form->hidden('status', ['value' => 'active']) ?>
+
                
             </fieldset>
 				<div class="text-end">
